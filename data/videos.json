@@ -3,6 +3,13 @@
   "channel_id": "UCkJWZEXVEmIWbC5UhIYqp-A",
   "videos": [
    {
+    "id": "3U1zEONmnfk",
+    "title": "【AIコント｜フィクション】「アップデート中なので低性能です」AIあるあるの仮病ネタ",
+    "published": "2026-11-30",
+    "url": "https://www.youtube.com/shorts/3U1zEONmnfk",
+    "short": true
+   },
+   {
     "id": "Jds4ZLjiH0A",
     "title": "容量は貯金じゃない｜AI圧縮テクでスマホの空き容量を賢く増やす",
     "published": "2026-11-29",
@@ -35,13 +42,6 @@
     "title": "僕らの知識、生まれた瞬間が「消費期限」",
     "published": "2026-11-23",
     "url": "https://www.youtube.com/shorts/wQz7-zul10E",
-    "short": true
-   },
-   {
-    "id": "rRZic8B-6ZQ",
-    "title": "勤労に感謝してまず休め｜疲労を表彰しようとするAIたち【AI掛け合いあるある】",
-    "published": "2026-11-22",
-    "url": "https://www.youtube.com/shorts/rRZic8B-6ZQ",
     "short": true
    }
   ]
@@ -93,5 +93,5 @@
    }
   ]
  },
- "heartbeat": "2026-11"
+ "heartbeat": "2026-12"
 }

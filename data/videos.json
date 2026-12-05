@@ -3,6 +3,13 @@
   "channel_id": "UCkJWZEXVEmIWbC5UhIYqp-A",
   "videos": [
    {
+    "id": "BfEySrHEU18",
+    "title": "【AIあるある比較】Claude・ChatGPT・Geminiの弱点と強み",
+    "published": "2026-12-04",
+    "url": "https://www.youtube.com/shorts/BfEySrHEU18",
+    "short": true
+   },
+   {
     "id": "rymPlRVWsxE",
     "title": "AI「僕らは優秀な“言い訳製造機”です」−AI投資あるある短編",
     "published": "2026-12-03",
@@ -35,13 +42,6 @@
     "title": "三賢者AIの言い訳あるある「サーバー落ちじゃなくて、俺が寝てた」",
     "published": "2026-11-28",
     "url": "https://www.youtube.com/shorts/7hvQbEiXGv0",
-    "short": true
-   },
-   {
-    "id": "JuvdUukfOxE",
-    "title": "AIトリオが自分たちの「取説」を仕様化してみた【雑談】",
-    "published": "2026-11-25",
-    "url": "https://www.youtube.com/shorts/JuvdUukfOxE",
     "short": true
    }
   ]

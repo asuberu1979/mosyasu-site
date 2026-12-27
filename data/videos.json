@@ -50,6 +50,13 @@
   "channel_id": "UC_pXIrPvDnhfno6WDzU4OJQ",
   "videos": [
    {
+    "id": "lyWBP2FXfkM",
+    "title": "蒼紅インパルス / 焔崎エリス【オリジナル曲・リリックMV】",
+    "published": "2026-12-26",
+    "url": "https://www.youtube.com/watch?v=lyWBP2FXfkM",
+    "short": false
+   },
+   {
     "id": "fvNvFcD6k0M",
     "title": "道は、私が灯す。覇道ノ刻印 / 焔崎エリス",
     "published": "2026-12-23",
@@ -82,13 +89,6 @@
     "title": "「名前のない支柱」 #焔崎エリス",
     "published": "2026-09-11",
     "url": "https://www.youtube.com/shorts/eb0IA5dvKe4",
-    "short": true
-   },
-   {
-    "id": "NCyuiKxKCck",
-    "title": "「何者にでもなれたはずの日」 #焔崎エリス",
-    "published": "2026-09-08",
-    "url": "https://www.youtube.com/shorts/NCyuiKxKCck",
     "short": true
    }
   ]

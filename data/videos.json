@@ -3,6 +3,13 @@
   "channel_id": "UCkJWZEXVEmIWbC5UhIYqp-A",
   "videos": [
    {
+    "id": "0W5b80andBo",
+    "title": "2027年も、増築中。｜模写栖とは？ 一枚の紙でできた家【チャンネル紹介】",
+    "published": "2026-12-31",
+    "url": "https://www.youtube.com/watch?v=0W5b80andBo",
+    "short": false
+   },
+   {
     "id": "z-Q5QlRz8dE",
     "title": "サンタの“経営”をAIがゆる分析したら、結局ブーメランでした",
     "published": "2026-12-25",
@@ -36,19 +43,19 @@
     "published": "2026-12-18",
     "url": "https://www.youtube.com/shorts/7I0myI4Y5TU",
     "short": true
-   },
-   {
-    "id": "OdvlQoByeWA",
-    "title": "“タイパ”を追う令和 vs “待つ時間”を楽しむ昭和｜三賢者の幸福談義",
-    "published": "2026-12-15",
-    "url": "https://www.youtube.com/shorts/OdvlQoByeWA",
-    "short": true
    }
   ]
  },
  "eris": {
   "channel_id": "UC_pXIrPvDnhfno6WDzU4OJQ",
   "videos": [
+   {
+    "id": "nCdfZLBh8dg",
+    "title": "その先はまだ未知の世界。｜焔崎エリス 新年の歌 2027【オリジナル曲】",
+    "published": "2026-12-31",
+    "url": "https://www.youtube.com/watch?v=nCdfZLBh8dg",
+    "short": false
+   },
    {
     "id": "8cfQrCQA-VY",
     "title": "その黒い太陽は、こちらを見ている。｜蒼紅インパルス / 焔崎エリス #shorts",
@@ -83,15 +90,8 @@
     "published": "2026-11-13",
     "url": "https://www.youtube.com/shorts/Bsuf5U-b1v0",
     "short": true
-   },
-   {
-    "id": "KV35KVmHv8c",
-    "title": "創造の境界線 ―創られた世界の証明―｜焔崎エリス Character Song",
-    "published": "2026-10-31",
-    "url": "https://www.youtube.com/watch?v=KV35KVmHv8c",
-    "short": false
    }
   ]
  },
- "heartbeat": "2026-12"
+ "heartbeat": "2027-01"
 }
